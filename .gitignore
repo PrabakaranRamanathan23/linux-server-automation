@@ -1,0 +1,35 @@
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Backups
+*.tar.gz
+*.bak
+backups/
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+id_ed25519*
+linux_lab_ed25519*
+
+# Raw system inventory
+docs/system-info.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
